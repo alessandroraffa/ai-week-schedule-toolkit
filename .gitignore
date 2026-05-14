@@ -1,0 +1,31 @@
+# Local/proprietary input copied from authenticated pages.
+input/schedule.html
+!input/schedule.sample.html
+
+# Personal attendee profiles. Publish only synthetic samples.
+input/profiles/*.json
+!input/profiles/*.sample.json
+
+# Generated data derived from the real schedule.
+output/data/*.json
+output/data/*.csv
+!output/data/*.sample.json
+!output/data/*.sample.csv
+
+# Generated attendee documents derived from the real schedule.
+output/docs/*.md
+!output/docs/*.sample.md
+
+# Local run logs and runtime process metadata.
+output/logs/*
+!output/logs/*.sample.log
+output/runtime/*
+!output/runtime/*.sample.pid
+
+# Python and OS noise.
+__pycache__/
+scripts/__pycache__/
+*.py[cod]
+.DS_Store
+
+private

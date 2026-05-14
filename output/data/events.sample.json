@@ -1,0 +1,46 @@
+[
+  {
+    "date": "2026-01-15",
+    "start_time": "09:30",
+    "end_time": "10:00",
+    "duration_minutes": 30,
+    "stage": "Sample Stage A",
+    "title": "Building a Friendly Agentic Workbench",
+    "speakers": [
+      "Alex Example"
+    ],
+    "companies": [
+      "Open Tools Lab"
+    ],
+    "tags": [
+      "agentic ai",
+      "developer tools"
+    ],
+    "topics": [
+      "agentic software development",
+      "human-in-the-loop coding workflows"
+    ]
+  },
+  {
+    "date": "2026-01-15",
+    "start_time": "10:15",
+    "end_time": "10:45",
+    "duration_minutes": 30,
+    "stage": "Sample Healthcare Stage",
+    "title": "Clinical Simulation with Responsible AI",
+    "speakers": [
+      "Mira Demo"
+    ],
+    "companies": [
+      "Care Simulation Institute"
+    ],
+    "tags": [
+      "healthcare",
+      "clinical ai"
+    ],
+    "topics": [
+      "safe clinical decision support",
+      "medical simulation workflows"
+    ]
+  }
+]

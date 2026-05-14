@@ -1,0 +1,40 @@
+{
+  "speakers": [
+    "Alex Example",
+    "Mira Demo"
+  ],
+  "topics": [
+    "agentic software",
+    "clinical ai",
+    "language models"
+  ],
+  "tags": [
+    "agentic ai",
+    "healthcare",
+    "llm"
+  ],
+  "companies": [
+    "Open Tools Lab",
+    "Care Simulation Institute"
+  ],
+  "keywords": [
+    "agentic",
+    "clinical",
+    "language"
+  ],
+  "stages": [
+    "Sample Stage A",
+    "Sample Healthcare Stage"
+  ],
+  "exclude_keywords": [
+    "welcome"
+  ],
+  "settings": {
+    "fill_empty_slots": true,
+    "min_gap_minutes": 0,
+    "daily_start_time": "09:00",
+    "daily_end_time": "18:30",
+    "fallback_score": 1,
+    "max_unscheduled_matches": 10
+  }
+}

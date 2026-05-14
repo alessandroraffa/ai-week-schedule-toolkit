@@ -1,0 +1,3 @@
+web safety: batch_size=1, web_delay=20.0s, web_jitter=10.0s, batch_delay=20.0s, web_backoff=45.0s
+research checkpoint: processed 1/2, enriched 1, pending 1
+research checkpoint: processed 2/2, enriched 2, pending 0

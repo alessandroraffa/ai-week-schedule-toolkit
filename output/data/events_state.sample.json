@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "source_sha256": "sample-source-hash",
+  "events": [
+    {
+      "event_id": "sample-agentic-workbench",
+      "date": "2026-01-15",
+      "start_time": "09:30",
+      "end_time": "10:00",
+      "duration_minutes": 30,
+      "stage": "Sample Stage A",
+      "title": "Building a Friendly Agentic Workbench",
+      "speakers": [
+        "Alex Example"
+      ],
+      "companies": [
+        "Open Tools Lab"
+      ],
+      "tags": [
+        "agentic ai",
+        "developer tools"
+      ],
+      "topics": [
+        "agentic software development",
+        "human-in-the-loop coding workflows"
+      ],
+      "research_model": "sample-model",
+      "research_content_hash": "sample-content-hash",
+      "research_schema_version": 1,
+      "research_context": "title-speakers-companies-web",
+      "content_hash": "sample-content-hash",
+      "active": true
+    }
+  ]
+}

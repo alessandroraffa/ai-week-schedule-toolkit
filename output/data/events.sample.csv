@@ -1,0 +1,3 @@
+date,start_time,end_time,duration_minutes,stage,title,speakers,companies,tags,topics
+2026-01-15,09:30,10:00,30,Sample Stage A,Building a Friendly Agentic Workbench,Alex Example,Open Tools Lab,agentic ai; developer tools,agentic software development; human-in-the-loop coding workflows
+2026-01-15,10:15,10:45,30,Sample Healthcare Stage,Clinical Simulation with Responsible AI,Mira Demo,Care Simulation Institute,healthcare; clinical ai,safe clinical decision support; medical simulation workflows

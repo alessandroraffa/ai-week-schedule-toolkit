@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "fill_empty_slots": true,
+    "min_gap_minutes": 0,
+    "daily_start_time": "09:00",
+    "daily_end_time": "18:30",
+    "fallback_score": 1,
+    "max_unscheduled_matches": 10
+  },
+  "preference_order": [
+    "keywords",
+    "topics",
+    "companies"
+  ],
+  "schedule": [
+    {
+      "date": "2026-01-15",
+      "start_time": "09:30",
+      "end_time": "10:00",
+      "duration_minutes": 30,
+      "stage": "Sample Stage A",
+      "title": "Building a Friendly Agentic Workbench",
+      "speakers": [
+        "Alex Example"
+      ],
+      "companies": [
+        "Open Tools Lab"
+      ],
+      "tags": [
+        "agentic ai",
+        "developer tools"
+      ],
+      "topics": [
+        "agentic software development",
+        "human-in-the-loop coding workflows"
+      ],
+      "score": 12300,
+      "matched": [
+        "keywords[0]: agentic software"
+      ],
+      "filler": false
+    }
+  ],
+  "unscheduled_conflicts": []
+}

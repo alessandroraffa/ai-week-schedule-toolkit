@@ -1,0 +1,13 @@
+[
+  {
+    "type": "stage_overlap",
+    "date": "2026-01-15",
+    "stage": "Sample Stage A",
+    "overlap_start": "09:45",
+    "overlap_end": "10:00",
+    "events": [
+      "Building a Friendly Agentic Workbench",
+      "A Synthetic Concurrent Session"
+    ]
+  }
+]
